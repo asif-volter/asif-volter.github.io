@@ -74,3 +74,17 @@ a:focus-visible, button:focus-visible {
   text-align: center;
   overflow-x: auto;
 }
+
+/* Keep the header visible while scrolling */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--theme);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Stop headings hiding under it when jumping from the table of contents */
+html {
+  scroll-padding-top: 70px;
+}
