@@ -1,7 +1,36 @@
 baseURL: "https://asif-volter.github.io/"
 title: volter
 theme: PaperMod
+copyright: "© 2027 Asif Volter"
+
 params:
-  homeInfoParams:
-    Title: volter
-    Content: Cybersecurity learnings and research
+  profileMode:
+    enabled: true
+    title: volter
+    subtitle: Cybersecurity learnings and research
+    imageUrl: "/images/avatar.png"
+    imageWidth: 180
+    imageHeight: 180
+    buttons:
+      - name: Blogs
+        url: /posts/
+      - name: About
+        url: /about/
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/asif-volter"
+    # - name: linkedin
+    #   url: "https://www.linkedin.com/in/your-name"
+
+menu:
+  main:
+    - name: Home
+      url: /
+      weight: 1
+    - name: Blogs
+      url: /posts/
+      weight: 2
+    - name: About
+      url: /about/
+      weight: 3
