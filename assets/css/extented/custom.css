@@ -1,0 +1,76 @@
+/* volter theme: gold hair, leather brown, dark medallion ring */
+:root {
+  --theme: #f7f3ea;
+  --entry: #fffdf8;
+  --primary: #2a2119;
+  --secondary: #6b5a45;
+  --content: #332a20;
+  --tertiary: #dccb9f;
+  --border: #e2d6b8;
+  --code-bg: #efe6d0;
+  --accent: #7a5416;
+  --ring: #c9a55c;
+}
+
+:root[data-theme="dark"] {
+  --theme: #17130f;
+  --entry: #221c16;
+  --primary: #f0e4c4;
+  --secondary: #b8a684;
+  --content: #ddd2ba;
+  --tertiary: #4a3c2a;
+  --border: #3d3224;
+  --code-bg: #2c241b;
+  --accent: #e0bd6e;
+  --ring: #e8d59e;
+}
+
+/* PaperMod's list pages use their own background */
+.list { background: var(--theme); }
+
+/* Site name and headings */
+.logo a, .profile h1, .post-title {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Avatar glow, echoing the gold ring */
+.profile img {
+  border-radius: 50%;
+  box-shadow: 0 0 32px color-mix(in srgb, var(--ring) 40%, transparent);
+}
+
+/* Home page buttons as small medallions */
+.profile .button {
+  background: var(--entry);
+  border: 2px solid var(--ring);
+  border-radius: 999px;
+}
+.profile .button:hover {
+  background: var(--ring);
+  color: #17130f;
+}
+
+/* Post cards */
+.post-entry {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--ring);
+}
+
+/* Links, including references */
+.post-content a { color: var(--accent); }
+
+/* Keyboard focus */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Mermaid diagrams on a light card in both modes */
+.post-content pre.mermaid {
+  background: #fffdf8 !important;
+  border: 1px solid var(--ring);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  overflow-x: auto;
+}
